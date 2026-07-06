@@ -80,7 +80,7 @@ public class MergeSort {
     
     public static void main(String args[]){
         
-        int myArray[] = {20, 11, 30, 10};
+        int myArray[] = {20, 11, 30, 10, 12, 6, 18, 1};
         int arraySize = myArray.length;
 
         //Printing original array.
