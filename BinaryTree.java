@@ -1,5 +1,6 @@
 //Creating a Binary Tree using Java
 // This Binary Tree comes under perfect, full, balanced and complete category.
+//Time complexity (best/avg/worst) will all be O(n) where n will be the number of nodes.
 
 class Node {
     int data;
