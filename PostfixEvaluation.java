@@ -1,4 +1,6 @@
 //Java code for showing how Postfix notations are evaluated through Stacks.
+//Postfix notations are read from Left to Right.
+//Time complexity for this is O(n^2).
 
 
 import java.util.*;
