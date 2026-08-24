@@ -80,7 +80,7 @@ public class PrefixEvaluation {
                 System.out.println("  | " + stack.get(j) + " |");
             }
 
-            System.out.println("  -------");
+            System.out.println("  ------");
         }
 
         System.out.println("\nFinal Answer = " + stack.pop());
